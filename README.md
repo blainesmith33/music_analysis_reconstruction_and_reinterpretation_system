@@ -1,5 +1,7 @@
 # Music Analysis, Reconstruction, and Reinterpretation System
 
+> **Canonical repository status (2026-12-08):** This branch currently contains documentation only. The described capabilities and proposed deliverables are design targets, not verified implementations in this repository.
+
 ## Overview
 
 The **Music Analysis, Reconstruction, and Reinterpretation System (MARRS)** is an AI-assisted music-production framework for studying older songs, identifying the musical and emotional elements that make them enduring, and rebuilding them as new contemporary interpretations.
